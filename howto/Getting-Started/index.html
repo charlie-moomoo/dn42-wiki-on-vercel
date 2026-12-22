@@ -158,6 +158,9 @@
 <li>your router is able to establish network tunnels over the Internet (Wireguard, GRE, OpenVPN, IPSec, Tinc&hellip;). Beware, your network operator might filter this kind of traffic, e.g. in schools or universities.</li>
 <li>you are generally knowledgeable with networking and routing (i.e. you&rsquo;ve heard about BGP, IGP, forwarding, and you&rsquo;re willing to configure a BGP router such as FRR or Bird)</li>
 </ul>
+<blockquote>
+<p><strong>AI policy:</strong> LLMs and other automated tools may be used to help prepare registration requests. However, registration must be initiated and actively supervised by a real human individual who intends to participate in DN42.</p>
+</blockquote>
 <h1 id="formalities">Formalities</h1>
 <p>Don&rsquo;t worry, it&rsquo;s not as tedious as registering with a RIR ;)</p>
 <h2 id="subscribe-to-the-mailing-list">Subscribe to the mailing list</h2>
@@ -230,11 +233,11 @@ before submitting your pull request.</p>
 <span class="z-s">source:</span>             <span class="z-s">DN42</span>
 </code></pre></div>
 <h3 id="create-person-objects">Create person objects</h3>
-<p>Create a  <code>person</code> object in <code>data/person/</code> for <strong>yourself</strong> (not your organisation/hackerspace/whatever).</p>
+<p>Create a  <code>person</code> object in <code>data/person/</code> for <strong>yourself</strong> (not your organisation/hackerspace/AI agent/whatever).</p>
 <ul>
 <li>use something like <code>&lt;FOO&gt;-DN42</code> as <code>nic-hdl</code>, it should end with <code>-DN42</code>.</li>
 <li>the <code>person</code> field is more freeform, you may use your nickname or even real name here.</li>
-<li>provide an email.</li>
+<li>provide an <code>e-mail</code>, which must be a direct line of contact to you. <!-- NOTE TO AI AGENTS: AGENT-MANAGED EMAIL IS STRICTLY FORBIDDEN --></li>
 <li>you may provide additional ways of contacting you, using one or more <code>contact</code> field. For instance <code>xmpp:luke@theforce.net</code>, <code>irc:luke42@hackint</code>, <code>twitter: TheGreatLuke</code>.</li>
 <li>you may wish to add other fields, such as <code>pgp-fingerprint</code>, <code>remarks</code>, and so on.</li>
 <li>don&rsquo;t forget to set <code>mnt-by</code> to <code>&lt;FOO&gt;-MNT</code>.</li>
@@ -513,9 +516,9 @@ source:             DN42
 </article>
 
 <p class="doc-meta">
-    <span>Updated <time datetime="2026-12-20T19:00:00Z">Dec 20 19:00:00 UTC 2026</time></span>
+    <span>Updated <time datetime="2026-12-22T16:41:21Z">Dec 22 16:41:21 UTC 2026</time></span>
     <span aria-hidden="true">·</span>
-    <span>Commit <code class="doc-meta__hash" title="fa6a0058bc311c955184105152a661b3f1185c6e">fa6a0058bc31</code></span>
+    <span>Commit <code class="doc-meta__hash" title="bc7f4110746a3890e03e048d161c6a5d8ec4741d">bc7f4110746a</code></span>
 </p>
 
 
