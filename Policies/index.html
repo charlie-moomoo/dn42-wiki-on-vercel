@@ -88,6 +88,8 @@
             
             <li data-level="3"><a data-section="#ipv6-allocations" href="#ipv6-allocations">IPv6 Allocations</a></li>
             
+            <li data-level="2"><a data-section="#use-of-aillms" href="#use-of-aillms">Use of AI/LLMs</a></li>
+            
             <li data-level="2"><a data-section="#bridging-from-the-internet" href="#bridging-from-the-internet">Bridging from the Internet</a></li>
             
             <li data-level="2"><a data-section="#network-port-scans" href="#network-port-scans">Network / Port scans</a></li>
@@ -199,6 +201,14 @@ Why should you get additional resources when other people will not be able to ha
 <p>The smallest routable IPv6 prefix size in dn42 is /64.</p>
 <p>There are very few reasons for not allocating the standard /48 address block; it provides a huge address space sufficient to run a global network whilst smaller block sizes can often be limiting.</p>
 <p>A typical IPv6 address plan will use /56 subnets per site, with the typical /48 providing for 256 x /56 sites and 256 x /64 networks per site.</p>
+<h2 id="use-of-aillms">Use of AI/LLMs</h2>
+<p>Human maintainers remain responsible and accountable for their network at all times.</p>
+<ul>
+<li>Autonomous accounts, resource registrations or networks operated entirely by AI agents or bots are not allowed.</li>
+<li>Agents are not permitted to act or provide consent on behalf of human operators.</li>
+<li>Human maintainers must be able to receive, read and personally respond to correspondence from other dn42 participants and registry maintainers.</li>
+</ul>
+<p>Autonomous agents are required to follow the <a href="/llms.txt">llms.txt</a> instructions.</p>
 <h2 id="bridging-from-the-internet">Bridging from the Internet</h2>
 <p>dn42 is a separate network from the public Internet. While dual-homed services can be beneficial (for example, looking glasses), users should not provide services that grant direct access to the dn42 address space from the Internet. This includes, public NAT gateways, VPN services, proxies, or other mechanisms that allow non-dn42 users to reach dn42 resources.</p>
 <p>dn42 is primarily for learning about network technologies. Providing zero effort access to the network runs counter to that core purpose and prevents users gaining experience of learning how to create and configure their own network.</p>
@@ -258,9 +268,9 @@ To identify the exact conflicts leading to the manual review requirement the fol
 </article>
 
 <p class="doc-meta">
-    <span>Updated <time datetime="2026-12-18T18:18:48Z">Dec 18 18:18:48 UTC 2026</time></span>
+    <span>Updated <time datetime="2026-12-30T22:21:06Z">Dec 30 22:21:06 UTC 2026</time></span>
     <span aria-hidden="true">·</span>
-    <span>Commit <code class="doc-meta__hash" title="47592dbfaef02cf4d34889ebb227d3546c6f87d2">47592dbfaef0</code></span>
+    <span>Commit <code class="doc-meta__hash" title="e99692dedca0c92b8dacc3ace86b712d975882c7">e99692dedca0</code></span>
 </p>
 
 
